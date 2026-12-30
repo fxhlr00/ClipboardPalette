@@ -109,3 +109,24 @@ ClipboardPalette/
 ## 开源许可
 
 本项目基于 [MIT License](LICENSE) 开源。
+
+## 界面截图
+
+<details>
+<summary>点击查看界面截图（共 7 张）</summary>
+
+![截图 1](docs/images/screenshot-01.png)
+
+![截图 2](docs/images/screenshot-02.png)
+
+![截图 3](docs/images/screenshot-03.png)
+
+![截图 4](docs/images/screenshot-04.png)
+
+![截图 5](docs/images/screenshot-05.png)
+
+![截图 6](docs/images/screenshot-06.png)
+
+![截图 7](docs/images/screenshot-07.png)
+
+</details>
