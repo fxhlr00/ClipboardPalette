@@ -4,7 +4,7 @@
 
 ## 下载安装
 
-- 前往 [Releases 页面](https://github.com/fxhlr00/ClipboardPalette/releases) 下载最新的 `剪贴板安装包.dmg`。
+- 前往 [Releases 页面](https://github.com/fxhlr00/ClipboardPalette/releases) 下载最新的 `ClipboardPalette-1.0.0.dmg`（即「剪贴板安装包」）。
 - 双击挂载 DMG，将里面的 `剪贴板.app` 拖入 `Applications`（应用程序）文件夹即可。
 - 首次使用「分段多次粘贴」功能需要在「系统设置 → 隐私与安全性 → 辅助功能」中允许「剪贴板」。
 
